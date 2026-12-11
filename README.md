@@ -26,9 +26,7 @@ wpmip-cyclone-tracks/
 ├── README.md
 ├── DATA_DESCRIPTION.md
 ├── CODE_DESCRIPTION.md
-├── manifest.csv
-├── coverage.csv
-├── read_release_tracks.py
+├── CITATION.tff
 ├── code/                              # Tracking and track-organization source
 └── data/
     ├── ERA5_reference/                # Original reference catalog
@@ -50,5 +48,6 @@ wpmip-cyclone-tracks/
 
 **Dataset citation:** [Authors]. [Year]. *WP-MIP Cyclone Tracking Dataset* (Version [version]) [Data set]. [Repository]. [DOI].
 
-**Contact:** [Contact email]  
-**License:** [To be specified]
+**Contact:** mingshi3@illinois.edu  
+**Data and documentation license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  
+**Source code license:** [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html)

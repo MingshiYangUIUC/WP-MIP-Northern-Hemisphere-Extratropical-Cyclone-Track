@@ -1,4 +1,4 @@
-# WP-MIP Cyclone Tracking Dataset
+# WP-MIP Northern Hemisphere Extratropical Cyclone Tracks
 
 **Six-hourly cyclone tracks from WP-MIP forecasts and ERA5**
 

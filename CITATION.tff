@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these cyclone tracks, please cite the archived dataset."
+type: dataset
+title: "WP-MIP Northern Hemisphere Extratropical Cyclone Tracks"
+authors:
+  - family-names: "Yang"
+    given-names: "Mingshi"
+  - family-names: "Wang"
+    given-names: "Zhuo"
+version: 1.0.0
+doi: "10.5281/zenodo.25076937"
+url: "https://doi.org/10.5281/zenodo.25076937"
+repository-code: "https://github.com/MingshiYangUIUC/WP-MIP-Northern-Hemisphere-Extratropical-Cyclone-Track"

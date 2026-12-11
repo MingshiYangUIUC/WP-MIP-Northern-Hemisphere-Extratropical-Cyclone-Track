@@ -46,7 +46,11 @@ wpmip-cyclone-tracks/
 
 **Method:** Crawford, A. D., Schreiber, E. A. P., Sommer, N., Serreze, M. C., Stroeve, J. C., & Barber, D. G. (2021). *Sensitivity of Northern Hemisphere Cyclone Detection and Tracking Results to Fine Spatial and Temporal Resolution Using ERA5*. **Monthly Weather Review, 149**, 2581–2598. https://doi.org/10.1175/MWR-D-20-0417.1
 
-**Dataset citation:** [Authors]. [Year]. *WP-MIP Cyclone Tracking Dataset* (Version [version]) [Data set]. [Repository]. [DOI].
+**Dataset citation:** Yang, M., & Wang, Z. (2026). *WP-MIP Northern Hemisphere Extratropical Cyclone Tracks* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25076937
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076937.svg)](https://doi.org/10.5281/zenodo.25076937)
+
+**Repository:** [https://github.com/MingshiYangUIUC/WP-MIP-Northern-Hemisphere-Extratropical-Cyclone-Track](https://github.com/MingshiYangUIUC/WP-MIP-Northern-Hemisphere-Extratropical-Cyclone-Track)
 
 **Contact:** mingshi3@illinois.edu  
 **Data and documentation license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  

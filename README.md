@@ -26,7 +26,7 @@ wpmip-cyclone-tracks/
 ├── README.md
 ├── DATA_DESCRIPTION.md
 ├── CODE_DESCRIPTION.md
-├── CITATION.tff
+├── CITATION.cff
 ├── code/                              # Tracking and track-organization source
 └── data/
     ├── ERA5_reference/                # Original reference catalog

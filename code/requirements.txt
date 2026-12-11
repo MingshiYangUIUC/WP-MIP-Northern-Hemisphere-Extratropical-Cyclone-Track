@@ -1,0 +1,9 @@
+numpy
+pandas
+xarray
+scipy
+scikit-image
+numba
+tqdm
+netCDF4
+dask[array]
